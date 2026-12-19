@@ -124,7 +124,7 @@ export default function AboutDataPage() {
           Bundled fictional alert records ({ALERTS.length})
         </h2>
         <p className="mt-1 text-sm text-ink-muted">
-          Every row below has <code>fictional: true</code>. Included to test exact matches, aliases, corporate suffix normalization, partial matches, and O/0 or I/1 near-miss traps.
+          Every row below has <code>fictional: true</code>. Included to test exact matches, aliases, corporate suffix normalization, partial matches, and O/0 or I/1 near-miss traps. Scroll sideways on small screens to view all columns.
         </p>
 
         <div className="mt-4 overflow-x-auto">

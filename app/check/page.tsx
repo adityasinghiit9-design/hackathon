@@ -201,7 +201,7 @@ export default function CheckPage() {
 
       {/* Verdict & Evidence section */}
       {result && (
-        <div ref={resultRef} className="space-y-5 scroll-mt-24 pt-2">
+        <div ref={resultRef} className="space-y-5 scroll-mt-32 pt-2">
           <SafetyBanner datasetAsOf={result.datasetAsOf} />
 
           <VerdictCard
@@ -224,7 +224,7 @@ export default function CheckPage() {
           {showComplaint && <ComplaintDraft result={result} />}
 
           {altMatch.options.length > 0 && (
-            <div ref={altRef} className="scroll-mt-24">
+            <div ref={altRef} className="scroll-mt-32">
               <AltList profile={altMatch.profile} options={altMatch.options} />
             </div>
           )}

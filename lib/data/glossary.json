@@ -1,0 +1,58 @@
+[
+  {
+    "id": "GLOSS-NSQ",
+    "term": "NSQ (Not of Standard Quality)",
+    "aliases": ["nsq", "not of standard quality", "fails quality"],
+    "definition": "A medicine sample tested by a drug regulator that failed one or more quality tests such as strength (assay), dissolution, or weight uniformity. Always check the exact batch number.",
+    "sourceLabel": "Regulatory glossary (plain-language summary)"
+  },
+  {
+    "id": "GLOSS-SPURIOUS",
+    "term": "Spurious drug",
+    "aliases": ["spurious", "fake", "counterfeit"],
+    "definition": "A product falsely labelled as another brand or manufacturer, or substituted in whole or part. A regulator notice is needed to confirm a spurious alert.",
+    "sourceLabel": "Regulatory glossary (plain-language summary)"
+  },
+  {
+    "id": "GLOSS-ADULTERATED",
+    "term": "Adulterated drug",
+    "aliases": ["adulterated", "contaminated"],
+    "definition": "A medicine found to contain foreign material, unsafe substances, or manufactured under unclean conditions.",
+    "sourceLabel": "Regulatory glossary (plain-language summary)"
+  },
+  {
+    "id": "GLOSS-MISBRANDED",
+    "term": "Misbranded drug",
+    "aliases": ["misbranded", "label error"],
+    "definition": "A medicine whose packaging or label is missing required warnings, carries false statements, or is styled to mislead buyers.",
+    "sourceLabel": "Regulatory glossary (plain-language summary)"
+  },
+  {
+    "id": "GLOSS-NOMATCH",
+    "term": "No match (not safe proof)",
+    "aliases": ["no match", "no_match", "safe"],
+    "definition": "No alert record matched your exact details in our bundled dataset as of the dataset date. It does not prove the medicine is safe, genuine, or unaffected by newer alerts.",
+    "sourceLabel": "MedSafe safety boundary"
+  },
+  {
+    "id": "GLOSS-NFV",
+    "term": "Not fully verifiable",
+    "aliases": ["not fully verifiable", "not_fully_verifiable", "partial", "near match"],
+    "definition": "Returned when details are missing, a barcode check digit fails, a batch is 1 character away from an alert, only part of an alert matches, or the pack predates our dataset.",
+    "sourceLabel": "MedSafe verdict engine"
+  },
+  {
+    "id": "GLOSS-GS1",
+    "term": "GS1 barcode & check digit",
+    "aliases": ["gs1", "gtin", "barcode", "check digit"],
+    "definition": "GS1 is a standard format for medicine barcodes containing GTIN (product code), expiry date, and batch number. A valid check digit only confirms the number format is valid, not that the pack is genuine.",
+    "sourceLabel": "GS1 Healthcare standard summary"
+  },
+  {
+    "id": "GLOSS-PVPI",
+    "term": "CDSCO & PvPI reporting",
+    "aliases": ["cdsco", "pvpi", "complaint", "report"],
+    "definition": "In India, CDSCO publishes drug quality alerts and PvPI (Pharmacovigilance Programme of India) tracks adverse events. Always verify current official portal URLs and helpline numbers before submitting a report.",
+    "sourceLabel": "India regulatory overview"
+  }
+]

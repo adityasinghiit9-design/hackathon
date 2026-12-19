@@ -1,0 +1,16 @@
+{
+  "asOf": "2026-08-15",
+  "coverageStart": "2024-01-01",
+  "sources": [
+    {
+      "name": "Demo Fictional Alert Dataset (Challenge CV-P03-019)",
+      "isDemo": true
+    },
+    {
+      "name": "CDSCO Official Monthly Drug Alert Portal (reference target — not bundled live)",
+      "url": "https://cdsco.gov.in/opencms/opencms/en/Notifications/Alerts/",
+      "isDemo": false
+    }
+  ],
+  "note": "Every alert row and price in this prototype is fictional demo data clearly labelled 'Demo data' / 'Demo price'. Real CDSCO alerts should only be imported via human-reviewed JSON with official report dates, list references, and source URLs."
+}

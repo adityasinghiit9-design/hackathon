@@ -1,0 +1,198 @@
+[
+  {
+    "id": "ALT-PARA500-1",
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "brand": "Generic Paracetamol 500 (Demo Jan Aushadhi ref)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 10.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 1.0,
+    "priceSource": {
+      "name": "Demo price — illustrative only (verify Jan Aushadhi / PMBJP list)",
+      "url": "https://janaushadhi.gov.in/"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-PARA500-2",
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "brand": "FeverNil 500 (Demo)",
+    "manufacturer": "CivicCare Labs",
+    "price": 14.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 1.4,
+    "priceSource": {
+      "name": "Demo price — illustrative only"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-PARA500-3",
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet",
+    "brand": "Painrelief 500 (Demo)",
+    "manufacturer": "HealthPlus",
+    "price": 22.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 2.2,
+    "priceSource": {
+      "name": "Demo price — illustrative only"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-PARA500-SYRUP",
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "syrup",
+    "brand": "ParaKid Syrup 500 (Form mismatch trap — must NOT appear for tablet)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 45.0,
+    "packSize": 1,
+    "unitLabel": "bottle",
+    "pricePerUnit": 45.0,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-PARA650-1",
+    "salt": "Paracetamol",
+    "strength": "650 mg",
+    "form": "tablet",
+    "brand": "Generic Paracetamol 650 (Demo)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 16.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 1.6,
+    "priceSource": {
+      "name": "Demo price — illustrative only (verify NPPA ceiling list)",
+      "url": "https://www.nppaindia.nic.in/"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-PARA650-2",
+    "salt": "Paracetamol",
+    "strength": "650 mg",
+    "form": "tablet",
+    "brand": "FebriCare 650 (Demo)",
+    "manufacturer": "NovaMed",
+    "price": 32.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 3.2,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-D3-1",
+    "salt": "Cholecalciferol",
+    "strength": "60000 IU",
+    "form": "capsule",
+    "brand": "Generic Vitamin D3 60000 IU (Demo)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 48.0,
+    "packSize": 4,
+    "unitLabel": "capsule",
+    "pricePerUnit": 12.0,
+    "priceSource": {
+      "name": "Demo price — illustrative only",
+      "url": "https://janaushadhi.gov.in/"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-D3-2",
+    "salt": "Cholecalciferol",
+    "strength": "60000 IU",
+    "form": "capsule",
+    "brand": "Vitaform D3 (Demo)",
+    "manufacturer": "LifeCare",
+    "price": 120.0,
+    "packSize": 4,
+    "unitLabel": "capsule",
+    "pricePerUnit": 30.0,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-AMLO5-1",
+    "salt": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet",
+    "brand": "Generic Amlodipine 5 (Demo)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 9.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 0.9,
+    "priceSource": {
+      "name": "Demo price — illustrative only",
+      "url": "https://janaushadhi.gov.in/"
+    },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-AMLO5-2",
+    "salt": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet",
+    "brand": "CardiSafe 5 (Demo)",
+    "manufacturer": "Medico",
+    "price": 34.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 3.4,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-MET500-1",
+    "salt": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "brand": "Generic Metformin 500 (Demo)",
+    "manufacturer": "Demo Generic Supply",
+    "price": 12.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 1.2,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  },
+  {
+    "id": "ALT-MET500-2",
+    "salt": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet",
+    "brand": "GlucoNorm 500 (Demo)",
+    "manufacturer": "CareLine",
+    "price": 26.0,
+    "packSize": 10,
+    "unitLabel": "tablet",
+    "pricePerUnit": 2.6,
+    "priceSource": { "name": "Demo price — illustrative only" },
+    "priceAsOf": "2026-08-15",
+    "fictional": true
+  }
+]

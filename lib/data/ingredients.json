@@ -1,0 +1,81 @@
+[
+  {
+    "brand": "Painrelief 500",
+    "aliases": ["PainRelief 500mg", "Pain Relief 500"],
+    "ingredients": ["Paracetamol"],
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "FebriCare 650",
+    "aliases": ["FebriCare Extra 650", "Febricare 650mg"],
+    "ingredients": ["Paracetamol"],
+    "salt": "Paracetamol",
+    "strength": "650 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "FeverNil 500",
+    "ingredients": ["Paracetamol"],
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "ColdEase Plus",
+    "ingredients": ["Paracetamol", "Cetirizine", "Phenylephrine"],
+    "strength": "500 mg / 5 mg / 5 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "Vitaform D3",
+    "ingredients": ["Cholecalciferol"],
+    "salt": "Cholecalciferol",
+    "strength": "60000 IU",
+    "form": "capsule"
+  },
+  {
+    "brand": "CardiSafe 5",
+    "ingredients": ["Amlodipine"],
+    "salt": "Amlodipine",
+    "strength": "5 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "GlucoNorm 500",
+    "aliases": ["Gluconorm 500mg"],
+    "ingredients": ["Metformin"],
+    "salt": "Metformin",
+    "strength": "500 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "AmoxiSafe 500",
+    "ingredients": ["Amoxicillin", "Penicillin"],
+    "salt": "Amoxicillin",
+    "strength": "500 mg",
+    "form": "capsule"
+  },
+  {
+    "brand": "GastroCalm 40",
+    "ingredients": ["Pantoprazole"],
+    "salt": "Pantoprazole",
+    "strength": "40 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "AllerClear 10",
+    "ingredients": ["Cetirizine"],
+    "salt": "Cetirizine",
+    "strength": "10 mg",
+    "form": "tablet"
+  },
+  {
+    "brand": "TempRelief 500",
+    "ingredients": ["Paracetamol"],
+    "salt": "Paracetamol",
+    "strength": "500 mg",
+    "form": "tablet"
+  }
+]
